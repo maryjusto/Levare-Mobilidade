@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Levare Mobilidade | Serviço 01: Transporte Regular de Turnos (Porta a Porta)</title>
+    <meta name="description" content="Memorial Descritivo de Serviço — Serviço 01: Transporte Regular de Turnos (Porta a Porta) da Levare Mobilidade em Ribas do Rio Pardo - MS.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'verde-profundo': '#35483F',
+                        'verde-escuro': '#24332C',
+                        'verde-vibrante': '#466154',
+                        'salvia': '#A8B5A0',
+                        'salvia-vibrante': '#B8C7AF',
+                        'areia': '#E9E4D9',
+                        'off-white': '#FAF9F5',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF9F5;
+            color: #35483F;
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 85% 20%, rgba(168, 181, 160, 0.25) 0%, rgba(53, 72, 63, 0) 55%),
+                        linear-gradient(135deg, #24332C 0%, #35483F 60%, #3F574C 100%);
+        }
+        .glass-card {
+            background: rgba(250, 249, 245, 0.08);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(168, 181, 160, 0.25);
+        }
+        .pattern-grid {
+            background-image: radial-gradient(#A8B5A0 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        .dropdown:hover .dropdown-menu,
+        .dropdown:focus-within .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+    </style>
+</head><body class="antialiased selection:bg-salvia selection:text-verde-profundo">
+
+    <!-- Top Institutional Bar -->
+    <div class="bg-verde-escuro text-areia text-xs py-2.5 px-4 border-b border-salvia/20">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2 font-medium">
+                <span class="inline-block w-2 h-2 rounded-full bg-salvia animate-pulse"></span>
+                <span>Operação Contínua 24/7 • Ribas do Rio Pardo – Mato Grosso do Sul (MS)</span>
+            </div>
+            <div class="flex items-center gap-4 text-salvia">
+                <span>Transporte Corporativo e Mobilidade Industrial • Complexo Suzano &amp; Parceiros</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation (Verde Profundo - 5 Botões Principais com Dropdown) -->
+    <header class="sticky top-0 z-50 bg-verde-profundo border-b border-salvia/20 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Institutional Logo SVG -->
+            <a href="index.html" class="flex items-center gap-3 group shrink-0">
+                <div class="w-11 h-11 rounded-xl bg-verde-escuro border border-salvia/30 flex items-center justify-center shadow-md group-hover:bg-verde-vibrante transition-colors">
+                    <svg class="w-7 h-7 text-off-white" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 27H14M4 32H11" stroke="#A8B5A0" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M14 25C14 20.5817 17.5817 17 22 17H32.5C35.2 17 37.6 18.4 39 20.7L41.8 25.3C42.6 26.5 43 27.9 43 29.3V31C43 32.1046 42.1046 33 41 33H38.5" stroke="#FAF9F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M14 25V31C14 32.1046 14.8954 33 16 33H18.5" stroke="#FAF9F5" stroke-width="2.8" stroke-linecap="round"/>
+                        <path d="M23.5 33H33.5" stroke="#FAF9F5" stroke-width="2.8" stroke-linecap="round"/>
+                        <circle cx="21" cy="33" r="3" fill="#A8B5A0" stroke="#FAF9F5" stroke-width="2"/>
+                        <circle cx="36" cy="33" r="3" fill="#A8B5A0" stroke="#FAF9F5" stroke-width="2"/>
+                        <path d="M21 23H35.5" stroke="#A8B5A0" stroke-width="2.2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-baseline gap-1.5">
+                        <span class="font-display font-extrabold text-xl tracking-tight text-off-white">LEVARE</span>
+                        <span class="font-display font-semibold text-[11px] tracking-widest uppercase text-verde-escuro bg-salvia px-2 py-0.5 rounded">Mobilidade</span>
+                    </div>
+                    <p class="text-[10px] text-areia/85 font-medium leading-tight mt-0.5">Leveza que acompanha cada deslocamento.</p>
+                </div>
+            </a>
+
+            <!-- Desktop 5 Main Dropdown Buttons -->
+            <nav class="hidden lg:flex items-center gap-2 text-sm font-semibold text-off-white">
+                
+                <!-- 1. Menu -->
+                <div class="relative dropdown">
+                    <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl hover:bg-verde-escuro/70 hover:text-salvia-vibrante transition-colors">
+                        <span>Menu</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-salvia"></i>
+                    </button>
+                    <div class="dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute left-0 mt-1.5 w-64 rounded-2xl bg-off-white text-verde-profundo shadow-xl border border-areia py-2 z-50">
+                        <a href="index.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="home" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Página Inicial (Visão Geral)</span>
+                        </a>
+                        <a href="index.html#empresa" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="building-2" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Apresentação da Empresa</span>
+                        </a>
+                        <a href="index.html#operacao" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="shield-check" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Operação 24/7 &amp; Frota</span>
+                        </a>
+                        <a href="index.html#servicos" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="layers" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Portfólio de Serviços</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2. Sobre nós -->
+                <div class="relative dropdown">
+                    <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl hover:bg-verde-escuro/70 hover:text-salvia-vibrante transition-colors">
+                        <span>Sobre nós</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-salvia"></i>
+                    </button>
+                    <div class="dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute left-0 mt-1.5 w-64 rounded-2xl bg-off-white text-verde-profundo shadow-xl border border-areia py-2 z-50">
+                        <a href="sobre-nos.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="book-open" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>História e Valores da Empresa</span>
+                        </a>
+                        <a href="sobre-nos.html#missao-visao" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="compass" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Missão, Visão e Pilares</span>
+                        </a>
+                        <a href="sobre-nos.html#governanca-ssma" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="award" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Cultura de Segurança SSMA</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. Serviços -->
+                <div class="relative dropdown">
+                    <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl hover:bg-verde-escuro/70 hover:text-salvia-vibrante transition-colors">
+                        <span>Serviços</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-salvia"></i>
+                    </button>
+                    <div class="dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute left-0 mt-1.5 w-80 rounded-2xl bg-off-white text-verde-profundo shadow-xl border border-areia py-2 z-50">
+                        <a href="servico-01.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <span class="bg-salvia text-verde-escuro font-bold px-1.5 py-0.5 rounded text-[10px]">01</span>
+                            <span>Transporte Regular de Turnos</span>
+                        </a>
+                        <a href="servico-02.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <span class="bg-salvia text-verde-escuro font-bold px-1.5 py-0.5 rounded text-[10px]">02</span>
+                            <span>Atendimento Sob Demanda</span>
+                        </a>
+                        <a href="servico-03.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <span class="bg-salvia text-verde-escuro font-bold px-1.5 py-0.5 rounded text-[10px]">03</span>
+                            <span>Traslado Executivo &amp; Aeroporto</span>
+                        </a>
+                        <a href="servico-04.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <span class="bg-salvia text-verde-escuro font-bold px-1.5 py-0.5 rounded text-[10px]">04</span>
+                            <span>Equipes Técnicas &amp; Prestadores</span>
+                        </a>
+                        <a href="servico-05.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <span class="bg-salvia text-verde-escuro font-bold px-1.5 py-0.5 rounded text-[10px]">05</span>
+                            <span>Gestão de Contratos Corporativos</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4. Provas | Cases -->
+                <div class="relative dropdown">
+                    <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl hover:bg-verde-escuro/70 hover:text-salvia-vibrante transition-colors">
+                        <span>Provas | Cases</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-salvia"></i>
+                    </button>
+                    <div class="dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute left-0 mt-1.5 w-72 rounded-2xl bg-off-white text-verde-profundo shadow-xl border border-areia py-2 z-50">
+                        <a href="cases-antes-depois.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="arrow-left-right" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Portfólio e Casos (Antes e Depois)</span>
+                        </a>
+                        <a href="avaliacoes-selos.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="badge-check" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Avaliações e Selos de Qualidade</span>
+                        </a>
+                        <a href="clientes-parceiros.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="handshake" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Clientes Parceiros (+10 Empresas)</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5. Contato -->
+                <div class="relative dropdown">
+                    <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-salvia text-verde-escuro font-bold hover:bg-salvia-vibrante transition-colors shadow-sm">
+                        <span>Contato</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-verde-escuro"></i>
+                    </button>
+                    <div class="dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute right-0 mt-1.5 w-72 rounded-2xl bg-off-white text-verde-profundo shadow-xl border border-areia py-2 z-50">
+                        <a href="orcamento.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="file-spreadsheet" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Formulário de Orçamento B2B</span>
+                        </a>
+                        <a href="contato.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Canais de Atendimento &amp; Mapa</span>
+                        </a>
+                    </div>
+                </div>
+
+            </nav>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobileMenuBtn" type="button" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl bg-verde-escuro text-off-white border border-salvia/30 hover:bg-verde-vibrante">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobileMenuDrawer" class="hidden lg:hidden bg-verde-escuro border-t border-salvia/20 px-4 pt-3 pb-6 space-y-4 text-sm text-off-white max-h-[82vh] overflow-y-auto">
+            <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-salvia mb-1.5">1. Menu</div>
+                <div class="grid grid-cols-1 gap-1 pl-2 border-l border-salvia/30">
+                    <a href="index.html" class="py-1.5 text-areia hover:text-white">Página Inicial</a>
+                    <a href="index.html#empresa" class="py-1.5 text-areia hover:text-white">Apresentação da Empresa</a>
+                    <a href="index.html#operacao" class="py-1.5 text-areia hover:text-white">Operação 24/7 &amp; Frota</a>
+                </div>
+            </div>
+            <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-salvia mb-1.5">2. Sobre nós</div>
+                <div class="grid grid-cols-1 gap-1 pl-2 border-l border-salvia/30">
+                    <a href="sobre-nos.html" class="py-1.5 text-areia hover:text-white">História e Valores da Empresa</a>
+                </div>
+            </div>
+            <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-salvia mb-1.5">3. Serviços</div>
+                <div class="grid grid-cols-1 gap-1 pl-2 border-l border-salvia/30">
+                    <a href="servico-01.html" class="py-1.5 text-areia hover:text-white">01. Transporte Regular de Turnos</a>
+                    <a href="servico-02.html" class="py-1.5 text-areia hover:text-white">02. Atendimento Sob Demanda</a>
+                    <a href="servico-03.html" class="py-1.5 text-areia hover:text-white">03. Traslado Executivo &amp; Aeroporto</a>
+                    <a href="servico-04.html" class="py-1.5 text-areia hover:text-white">04. Equipes Técnicas &amp; Prestadores</a>
+                    <a href="servico-05.html" class="py-1.5 text-areia hover:text-white">05. Gestão de Contratos Corporativos</a>
+                </div>
+            </div>
+            <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-salvia mb-1.5">4. Provas | Cases</div>
+                <div class="grid grid-cols-1 gap-1 pl-2 border-l border-salvia/30">
+                    <a href="cases-antes-depois.html" class="py-1.5 text-areia hover:text-white">Portfólio e Casos (Antes e Depois)</a>
+                    <a href="avaliacoes-selos.html" class="py-1.5 text-areia hover:text-white">Avaliações e Selos de Qualidade</a>
+                    <a href="clientes-parceiros.html" class="py-1.5 text-areia hover:text-white">Clientes Parceiros (+10 Clientes)</a>
+                </div>
+            </div>
+            <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-salvia mb-1.5">5. Contato</div>
+                <div class="grid grid-cols-1 gap-1 pl-2 border-l border-salvia/30">
+                    <a href="orcamento.html" class="py-1.5 text-areia hover:text-white">Formulário de Orçamento</a>
+                    <a href="contato.html" class="py-1.5 text-areia hover:text-white">Dados de Contato &amp; Mapa</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-off-white relative overflow-hidden">
+        <div class="absolute inset-0 pattern-grid opacity-10 pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-7">
+                    <div class="inline-flex items-center gap-2.5 bg-salvia/20 border border-salvia/40 text-salvia-vibrante px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
+                        <i data-lucide="route" class="w-4 h-4"></i>
+                        <span>Memorial Descritivo • Serviço 01</span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.1] tracking-tight text-off-white">
+                        Transporte Regular de Turnos <span class="text-salvia-vibrante">(Porta a Porta)</span>
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-areia/90 leading-relaxed max-w-2xl font-normal">
+                        Deslocamento diário, programado e contínuo de colaboradores entre suas residências na área urbana de <strong>Ribas do Rio Pardo – MS</strong> e a unidade industrial da <strong>Suzano</strong>, cobrindo todos os turnos operacionais e administrativos — inclusive períodos noturnos, madrugadas, finais de semana e feriados.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#simulacao" class="inline-flex items-center gap-2.5 bg-salvia hover:bg-salvia-vibrante text-verde-escuro font-display font-extrabold text-base px-7 py-4 rounded-xl shadow-xl transition-all">
+                            <span>Simular Roteirização de Turno</span>
+                            <i data-lucide="calendar-check" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#turnos" class="inline-flex items-center gap-2.5 bg-off-white/10 hover:bg-off-white/20 border border-areia/30 text-off-white font-display font-bold text-base px-7 py-4 rounded-xl transition-all">
+                            <span>Ver Grade de Turnos</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Pillars -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-salvia/25">
+                        <div>
+                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-salvia-vibrante">24/7/365</div>
+                            <div class="text-xs sm:text-sm text-areia/80 mt-0.5">Sincronia total com o calendário fabril</div>
+                        </div>
+                        <div>
+                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-salvia-vibrante">15–20 min</div>
+                            <div class="text-xs sm:text-sm text-areia/80 mt-0.5">Antecedência antes do início do turno</div>
+                        </div>
+                        <div>
+                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-salvia-vibrante">&gt; 99% SLA</div>
+                            <div class="text-xs sm:text-sm text-areia/80 mt-0.5">Pontualidade na chegada à planta</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Highlight Card -->
+                <div class="lg:col-span-5">
+                    <div class="glass-card rounded-3xl p-7 sm:p-8 shadow-2xl space-y-6">
+                        <div class="flex items-center justify-between border-b border-salvia/20 pb-5">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-widest text-salvia">Serviço Principal e Estruturante</span>
+                                <h2 class="font-display font-bold text-xl text-off-white mt-1">Conexão Residência ↔ Planta Suzano</h2>
+                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-salvia text-verde-escuro flex items-center justify-center font-bold">
+                                <i data-lucide="home" class="w-6 h-6"></i>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3.5 bg-verde-escuro/60 p-4 rounded-2xl border border-salvia/15">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-salvia shrink-0 mt-0.5"></i>
+                                <div>
+                                    <h3 class="font-display font-bold text-sm text-off-white">Embarque e Desembarque Porta a Porta</h3>
+                                    <p class="text-xs text-areia/80 mt-1 leading-relaxed">Coleta na residência do trabalhador e desembarque seguro nas portarias designadas da unidade industrial.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 bg-verde-escuro/60 p-4 rounded-2xl border border-salvia/15">
+                                <i data-lucide="clock" class="w-5 h-5 text-salvia shrink-0 mt-0.5"></i>
+                                <div>
+                                    <h3 class="font-display font-bold text-sm text-off-white">Eliminação do Gargalo Logístico</h3>
+                                    <p class="text-xs text-areia/80 mt-1 leading-relaxed">Cobertura integral em horários nos quais o transporte coletivo convencional não opera ou é insuficiente.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 bg-verde-escuro/60 p-4 rounded-2xl border border-salvia/15">
+                                <i data-lucide="shield-check" class="w-5 h-5 text-salvia shrink-0 mt-0.5"></i>
+                                <div>
+                                    <h3 class="font-display font-bold text-sm text-off-white">Continuidade Operacional</h3>
+                                    <p class="text-xs text-areia/80 mt-1 leading-relaxed">Assegura pontualidade na troca de turnos, reduz o desgaste físico do colaborador e protege a operação da fábrica.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1. Visão Geral & 2. Público-Alvo e Abrangência Geográfica -->
+    <section id="visao-geral" class="py-20 lg:py-24 bg-off-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                <!-- 1. Visão Geral e Objetivo do Serviço -->
+                <div class="lg:col-span-5 space-y-5">
+                    <span class="inline-block bg-areia text-verde-profundo font-display font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-lg">
+                        1. Visão Geral e Objetivo do Serviço
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-verde-profundo leading-tight">
+                        Pontualidade na troca de turnos e bem-estar do trabalhador.
+                    </h2>
+                    <p class="text-base text-verde-profundo/80 leading-relaxed">
+                        O Transporte Regular de Turnos (Porta a Porta) é o serviço principal e estruturante da <strong>Levare Mobilidade</strong>. Ele consiste no deslocamento diário, programado e contínuo de colaboradores entre suas residências na área urbana de <strong>Ribas do Rio Pardo – MS</strong> e a unidade industrial da <strong>Suzano</strong> (e vice-versa).
+                    </p>
+                    <p class="text-sm text-verde-profundo/80 leading-relaxed">
+                        O objetivo central desta solução é eliminar o gargalo logístico enfrentado por profissionais da indústria em horários nos quais o transporte coletivo convencional não opera ou possui cobertura insuficiente.
+                    </p>
+                    <div class="bg-areia/70 border-l-4 border-verde-profundo p-5 rounded-r-2xl">
+                        <p class="text-sm font-medium text-verde-profundo leading-relaxed">
+                            Ao garantir embarque próximo ou diretamente na residência do trabalhador e desembarque seguro nas portarias designadas da planta industrial, o serviço assegura pontualidade na troca de turnos, reduz o desgaste físico do colaborador e protege a continuidade operacional da fábrica.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2. Público-Alvo e Abrangência Geográfica (Todos os cards com a mesma cor) -->
+                <div id="publico" class="lg:col-span-7 space-y-6">
+                    <div>
+                        <span class="inline-block bg-verde-profundo text-salvia-vibrante font-display font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-lg mb-2">
+                            2. Público-Alvo e Abrangência Geográfica
+                        </span>
+                        <h3 class="font-display font-bold text-2xl text-verde-profundo">
+                            Quem atendemos e cobertura territorial em Ribas do Rio Pardo
+                        </h3>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div class="bg-white border border-areia p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-11 h-11 rounded-xl bg-verde-profundo text-salvia-vibrante flex items-center justify-center mb-4">
+                                <i data-lucide="factory" class="w-5 h-5"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-lg text-verde-profundo mb-2">Operadores de Produção e Área Industrial</h4>
+                            <p class="text-sm text-verde-profundo/75 leading-relaxed">
+                                Profissionais que atuam em escalas de revezamento contínuo (24h) na fabricação de celulose, recuperação química, utilidades e áreas de apoio.
+                            </p>
+                        </div>
+
+                        <div class="bg-white border border-areia p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-11 h-11 rounded-xl bg-verde-profundo text-salvia-vibrante flex items-center justify-center mb-4">
+                                <i data-lucide="wrench" class="w-5 h-5"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-lg text-verde-profundo mb-2">Equipes de Manutenção e Confiabilidade</h4>
+                            <p class="text-sm text-verde-profundo/75 leading-relaxed">
+                                Técnicos mecânicos, eletricistas, instrumentistas e especialistas que cumprem turnos fixos ou escalas alternadas.
+                            </p>
+                        </div>
+
+                        <div class="bg-white border border-areia p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-11 h-11 rounded-xl bg-verde-profundo text-salvia-vibrante flex items-center justify-center mb-4">
+                                <i data-lucide="user-check" class="w-5 h-5"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-lg text-verde-profundo mb-2">Lideranças Operacionais e Supervisores</h4>
+                            <p class="text-sm text-verde-profundo/75 leading-relaxed">
+                                Coordenadores e supervisores de turno que necessitam chegar com antecedência para a passagem de serviço.
+                            </p>
+                        </div>
+
+                        <div class="bg-white border border-areia p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-11 h-11 rounded-xl bg-verde-profundo text-salvia-vibrante flex items-center justify-center mb-4">
+                                <i data-lucide="briefcase" class="w-5 h-5"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-lg text-verde-profundo mb-2">Colaboradores Administrativos em Horários Estendidos</h4>
+                            <p class="text-sm text-verde-profundo/75 leading-relaxed">
+                                Profissionais que iniciam a jornada antes do horário comercial ou encerram atividades após o fechamento do transporte urbano.
+                            </p>
+                        </div>
+
+                        <div class="sm:col-span-2 bg-white border border-areia p-6 rounded-2xl shadow-sm flex flex-col sm:flex-row items-start sm:items-center gap-5">
+                            <div class="w-12 h-12 rounded-xl bg-verde-profundo text-salvia-vibrante flex items-center justify-center shrink-0">
+                                <i data-lucide="map" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-lg text-verde-profundo mb-1">Abrangência Territorial Integral</h4>
+                                <p class="text-sm text-verde-profundo/75 leading-relaxed">
+                                    Cobertura integral dos bairros residenciais, loteamentos e áreas habitacionais de Ribas do Rio Pardo – MS, com rotas otimizadas até o complexo industrial da Suzano.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Funcionamento Operacional e Cobertura de Turnos -->
+    <section id="turnos" class="py-20 bg-areia/55 border-y border-areia">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block bg-verde-profundo text-salvia-vibrante font-display font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-lg mb-3">
+                    3. Funcionamento Operacional e Cobertura de Turnos
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-verde-profundo">
+                    Operação 24 horas por dia, 7 dias por semana, 365 dias por ano
+                </h2>
+                <p class="text-base text-verde-profundo/80 mt-3">
+                    A operação é desenhada em sincronia total com o calendário fabril da Suzano, dividindo-se nas seguintes faixas e janelas operacionais:
+                </p>
+            </div>
+
+            <!-- Grid de 4 Turnos (Todos com a mesma cor off-white) -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <!-- Turno A -->
+                <div class="bg-off-white rounded-3xl p-7 border border-areia shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="text-xs font-bold uppercase tracking-wider bg-areia text-verde-profundo px-3 py-1 rounded-full">05h30 às 07h00</span>
+                            <i data-lucide="sunrise" class="w-6 h-6 text-verde-profundo"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-verde-profundo mb-2">Turno A (Manhã)</h3>
+                        <p class="text-xs font-semibold text-verde-vibrante mb-3">Entrada do 1º turno operacional e equipe administrativa.</p>
+                        <p class="text-sm text-verde-profundo/80 leading-relaxed">
+                            Busca domiciliar rápida antes do amanhecer, evitando longas esperas em pontos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Turno B -->
+                <div class="bg-off-white rounded-3xl p-7 border border-areia shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="text-xs font-bold uppercase tracking-wider bg-areia text-verde-profundo px-3 py-1 rounded-full">14h00 às 16h30</span>
+                            <i data-lucide="sun" class="w-6 h-6 text-verde-profundo"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-verde-profundo mb-2">Turno B (Tarde)</h3>
+                        <p class="text-xs font-semibold text-verde-vibrante mb-3">Saída do turno matutino e entrada do turno vespertino.</p>
+                        <p class="text-sm text-verde-profundo/80 leading-relaxed">
+                            Sincronização exata com o relógio de ponto para evitar atrasos na rendição.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Turno C -->
+                <div class="bg-off-white rounded-3xl p-7 border border-areia shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="text-xs font-bold uppercase tracking-wider bg-areia text-verde-profundo px-3 py-1 rounded-full">22h30 às 00h30</span>
+                            <i data-lucide="moon" class="w-6 h-6 text-verde-profundo"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-verde-profundo mb-2">Turno C (Noite / Madrugada)</h3>
+                        <p class="text-xs font-semibold text-verde-vibrante mb-3">Entrada do turno noturno e retorno seguro do turno da tarde.</p>
+                        <p class="text-sm text-verde-profundo/80 leading-relaxed">
+                            Segurança reforçada no embarque/desembarque na porta de casa durante a madrugada.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Finais de Semana e Feriados -->
+                <div class="bg-off-white rounded-3xl p-7 border border-areia shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="text-xs font-bold uppercase tracking-wider bg-areia text-verde-profundo px-3 py-1 rounded-full">Contínua (24h)</span>
+                            <i data-lucide="calendar-days" class="w-6 h-6 text-verde-profundo"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-verde-profundo mb-2">Finais de Semana e Feriados</h3>
+                        <p class="text-xs font-semibold text-verde-vibrante mb-3">Escalas de revezamento ininterrupto da planta industrial.</p>
+                        <p class="text-sm text-verde-profundo/80 leading-relaxed">
+                            Manutenção integral da frota mesmo quando o transporte público reduz linhas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Etapas da Jornada Diária (Passo a Passo — Todos os 4 cards com a mesma cor) -->
+            <div class="bg-off-white rounded-3xl p-8 sm:p-10 border border-areia shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 pb-5 border-b border-areia gap-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-verde-vibrante">Fluxo Operacional Padronizado</span>
+                        <h3 class="font-display font-extrabold text-2xl text-verde-profundo mt-1">Etapas da Jornada Diária (Passo a Passo)</h3>
+                    </div>
+                    <span class="inline-flex items-center gap-2 text-xs font-bold bg-areia text-verde-profundo px-4 py-2 rounded-xl">
+                        <i data-lucide="clock-4" class="w-4 h-4"></i>
+                        <span>Antecedência de 15 a 20 min na portaria</span>
+                    </span>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Etapa 1 -->
+                    <div class="bg-white border border-areia rounded-2xl p-6 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="font-display font-extrabold text-sm text-verde-escuro bg-salvia px-3 py-1 rounded-lg">Etapa 01</span>
+                            <i data-lucide="map-pinned" class="w-5 h-5 text-verde-profundo"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-base text-verde-profundo">Planejamento Inteligente de Rotas (Roteirização)</h4>
+                        <p class="text-xs text-verde-profundo/80 leading-relaxed">
+                            Com base nos endereços e escalas enviados previamente pelo RH ou gestores da contratante, a equipe logística da Levare agrupa os passageiros por proximidade geográfica e horário de turno, definindo roteiros otimizados para que o tempo máximo de percurso dentro da cidade seja curto e previsível.
+                        </p>
+                    </div>
+
+                    <!-- Etapa 2 -->
+                    <div class="bg-white border border-areia rounded-2xl p-6 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="font-display font-extrabold text-sm text-verde-escuro bg-salvia px-3 py-1 rounded-lg">Etapa 02</span>
+                            <i data-lucide="bell-ring" class="w-5 h-5 text-verde-profundo"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-base text-verde-profundo">Confirmação e Aviso Antecipado ao Passageiro</h4>
+                        <p class="text-xs text-verde-profundo/80 leading-relaxed">
+                            Cada colaborador recebe previamente o horário estimado de passagem do veículo em sua residência, a identificação do motorista e a placa do carro ou van.
+                        </p>
+                    </div>
+
+                    <!-- Etapa 3 -->
+                    <div class="bg-white border border-areia rounded-2xl p-6 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="font-display font-extrabold text-sm text-verde-escuro bg-salvia px-3 py-1 rounded-lg">Etapa 03</span>
+                            <i data-lucide="navigation" class="w-5 h-5 text-verde-profundo"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-base text-verde-profundo">Embarque Porta a Porta (Residência → Fábrica)</h4>
+                        <p class="text-xs text-verde-profundo/80 leading-relaxed">
+                            O veículo realiza a coleta diretamente na porta da residência (ou em ponto combinado de fácil acesso em vias restritas), seguindo em trajeto direto e seguro pela rodovia até a portaria da Suzano com margem de antecedência de 15 a 20 minutos antes do início do turno.
+                        </p>
+                    </div>
+
+                    <!-- Etapa 4 -->
+                    <div class="bg-white border border-areia rounded-2xl p-6 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="font-display font-extrabold text-sm text-verde-escuro bg-salvia px-3 py-1 rounded-lg">Etapa 04</span>
+                            <i data-lucide="home" class="w-5 h-5 text-verde-profundo"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-base text-verde-profundo">Desembarque e Retorno (Fábrica → Residência)</h4>
+                        <p class="text-xs text-verde-profundo/80 leading-relaxed">
+                            Ao término do expediente, os veículos já estarão posicionados na área de embarque da unidade industrial aguardando a saída dos colaboradores, realizando o trajeto de retorno e deixando cada profissional na porta de sua casa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Frota, Segurança e Conformidade Industrial (SSMA) (Todos os 5 cards com a mesma cor) -->
+    <section id="ssma" class="py-20 lg:py-24 bg-off-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+                <div class="max-w-2xl">
+                    <span class="inline-block bg-areia text-verde-profundo font-display font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-lg mb-3">
+                        4. Frota, Segurança e Conformidade Industrial (SSMA)
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-verde-profundo">
+                        Protocolos rígidos de Saúde, Segurança e Meio Ambiente
+                    </h2>
+                </div>
+                <p class="text-sm text-verde-profundo/75 max-w-sm">
+                    Para operar no entorno e nos acessos de uma indústria do porte da Suzano, a Levare Mobilidade adota cinco pilares operacionais de segurança.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Item 1 -->
+                <div class="group bg-white border border-areia hover:border-verde-profundo rounded-3xl p-7 transition-all shadow-sm hover:shadow-lg">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="font-display font-extrabold text-sm text-verde-escuro bg-salvia px-3 py-1 rounded-lg">01</span>
+                        <i data-lucide="car-front" class="w-6 h-6 text-verde-profundo group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-verde-profundo mb-3">
+                        Dimensionamento Flexível da Frota
+                    </h3>
+                    <p class="text-sm text-verde-profundo/80 leading-relaxed">
+                        Utilização de carros executivos (sedans e SUVs) para grupos menores ou rotas dispersas, e vans executivas climatizadas para rotas com maior concentração de colaboradores no mesmo bairro.
+                    </p>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="group bg-white border border-areia hover:border-verde-profundo rounded-3xl p-7 transition-all shadow-sm hover:shadow-lg">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="font-display font-extrabold text-sm text-verde-escuro bg-salvia px-3 py-1 rounded-lg">02</span>
+                        <i data-lucide="clipboard-check" class="w-6 h-6 text-verde-profundo group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-verde-profundo mb-3">
+                        Manutenção Preventiva Rigorosa
+                    </h3>
+                    <p class="text-sm text-verde-profundo/80 leading-relaxed">
+                        Revisões periódicas programadas em itens críticos (freios, pneus, suspensão, iluminação, ar-condicionado e cintos de segurança em todos os assentos), acompanhadas de checklist diário antes do início das viagens.
+                    </p>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="group bg-white border border-areia hover:border-verde-profundo rounded-3xl p-7 transition-all shadow-sm hover:shadow-lg">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="font-display font-extrabold text-sm text-verde-escuro bg-salvia px-3 py-1 rounded-lg">03</span>
+                        <i data-lucide="id-card" class="w-6 h-6 text-verde-profundo group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-verde-profundo mb-3">
+                        Capacitação e Perfil dos Motoristas
+                    </h3>
+                    <p class="text-sm text-verde-profundo/80 leading-relaxed">
+                        Profissionais habilitados na categoria adequada (EAR – Exerce Atividade Remunerada), treinados em direção defensiva, condução em rodovias, primeiros socorros e normas internas de trânsito da Suzano.
+                    </p>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="group bg-white border border-areia hover:border-verde-profundo rounded-3xl p-7 transition-all shadow-sm hover:shadow-lg">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="font-display font-extrabold text-sm text-verde-escuro bg-salvia px-3 py-1 rounded-lg">04</span>
+                        <i data-lucide="file-badge" class="w-6 h-6 text-verde-profundo group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-verde-profundo mb-3">
+                        Documentação e Seguros
+                    </h3>
+                    <p class="text-sm text-verde-profundo/80 leading-relaxed">
+                        Veículos devidamente licenciados, cadastrados nos órgãos competentes de transporte e cobertos por seguro total com cobertura específica para passageiros (APP – Acidentes Pessoais de Passageiros).
+                    </p>
+                </div>
+
+                <!-- Item 5 (Mesma cor branca dos demais cards) -->
+                <div class="group bg-white border border-areia hover:border-verde-profundo rounded-3xl p-7 transition-all shadow-sm hover:shadow-lg md:col-span-2 lg:col-span-2 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="font-display font-extrabold text-sm text-verde-escuro bg-salvia px-3 py-1 rounded-lg">05 • Telemetria &amp; GPS</span>
+                            <i data-lucide="radar" class="w-6 h-6 text-verde-profundo group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-2xl text-verde-profundo mb-3">
+                            Monitoramento e Rastreamento em Tempo Real
+                        </h3>
+                        <p class="text-sm sm:text-base text-verde-profundo/80 leading-relaxed">
+                            Todos os veículos contam com rastreamento via GPS e telemetria para controle de velocidade, cumprimento de rota e comprovação exata dos horários de embarque e chegada.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-areia flex flex-wrap gap-3">
+                        <span class="text-xs font-semibold bg-areia text-verde-profundo px-3 py-1.5 rounded-lg">Rastreamento GPS 24h</span>
+                        <span class="text-xs font-semibold bg-areia text-verde-profundo px-3 py-1.5 rounded-lg">Controle de Velocidade</span>
+                        <span class="text-xs font-semibold bg-areia text-verde-profundo px-3 py-1.5 rounded-lg">Auditoria de Horários</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Benefícios Estratégicos & 6. Indicadores de Qualidade (SLA) -->
+    <section id="beneficios" class="py-20 lg:py-24 bg-verde-escuro text-off-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block bg-salvia/20 border border-salvia/40 text-salvia-vibrante font-display font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-lg mb-3">
+                    5. Benefícios Estratégicos
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-off-white">
+                    Valor compartilhado entre a operação industrial e o colaborador
+                </h2>
+            </div>
+
+            <!-- Benefícios Grid (Ambos os cards com a mesma cor verde-profundo) -->
+            <div class="grid md:grid-cols-2 gap-8 mb-20">
+                <!-- Para a Contratante -->
+                <div class="bg-verde-profundo border border-salvia/30 rounded-3xl p-8 sm:p-10 shadow-lg">
+                    <div class="w-12 h-12 rounded-2xl bg-salvia text-verde-escuro flex items-center justify-center mb-6">
+                        <i data-lucide="building-2" class="w-6 h-6"></i>
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-salvia">Para a Contratante</span>
+                    <h3 class="font-display font-bold text-2xl text-off-white mt-1 mb-6">Suzano e Empresas Parceiras</h3>
+                    <ul class="space-y-3.5 text-sm sm:text-base text-areia/90">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-salvia-vibrante shrink-0 mt-0.5"></i>
+                            <span>Redução drástica de atrasos e absenteísmo nas trocas de turno.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-salvia-vibrante shrink-0 mt-0.5"></i>
+                            <span>Continuidade operacional garantida em horários críticos e feriados.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-salvia-vibrante shrink-0 mt-0.5"></i>
+                            <span>Mitigação de riscos de acidentes de trajeto (<em>in itinere</em>).</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-salvia-vibrante shrink-0 mt-0.5"></i>
+                            <span>Previsibilidade orçamentária e controle auditável por centro de custo.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-salvia-vibrante shrink-0 mt-0.5"></i>
+                            <span>Fortalecimento da retenção de talentos e clima organizacional.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Para o Colaborador -->
+                <div class="bg-verde-profundo border border-salvia/30 rounded-3xl p-8 sm:p-10 shadow-lg">
+                    <div class="w-12 h-12 rounded-2xl bg-salvia text-verde-escuro flex items-center justify-center mb-6">
+                        <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-salvia">Para o Colaborador</span>
+                    <h3 class="font-display font-bold text-2xl text-off-white mt-1 mb-6">Qualidade de Vida e Segurança</h3>
+                    <ul class="space-y-3.5 text-sm sm:text-base text-areia/90">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-salvia-vibrante shrink-0 mt-0.5"></i>
+                            <span>Segurança pessoal ao sair ou chegar em casa durante a madrugada.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-salvia-vibrante shrink-0 mt-0.5"></i>
+                            <span>Mais tempo de descanso e convivência familiar devido à rota otimizada.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-salvia-vibrante shrink-0 mt-0.5"></i>
+                            <span>Conforto térmico, veículos higienizados e viagem tranquila.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-salvia-vibrante shrink-0 mt-0.5"></i>
+                            <span>Eliminação da dependência de horários limitados do transporte público.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-salvia-vibrante shrink-0 mt-0.5"></i>
+                            <span>Atendimento humanizado, pontual e respeitoso todos os dias.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 6. Indicadores de Qualidade e Acordo de Nível de Serviço (SLA) -->
+            <div id="sla">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                    <div>
+                        <span class="inline-block bg-salvia/20 border border-salvia/40 text-salvia-vibrante font-display font-bold text-xs uppercase tracking-widest px-3 py-1 rounded-md mb-2">
+                            6. Indicadores de Qualidade e Acordo de Nível de Serviço (SLA)
+                        </span>
+                        <h3 class="font-display font-bold text-2xl sm:text-3xl text-off-white">
+                            Métricas mensais auditadas junto à gestão da contratante
+                        </h3>
+                    </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <div class="bg-off-white/5 border border-salvia/20 rounded-2xl p-6 hover:bg-off-white/10 transition-colors">
+                        <div class="font-display font-extrabold text-3xl text-salvia-vibrante mb-2">&gt; 99%</div>
+                        <h4 class="font-display font-bold text-base text-off-white mb-2">Índice de Pontualidade na Chegada à Planta</h4>
+                        <p class="text-xs text-areia/80 leading-relaxed">Meta superior a 99% de chegadas dentro da janela estabelecida antes da troca de turno.</p>
+                    </div>
+
+                    <div class="bg-off-white/5 border border-salvia/20 rounded-2xl p-6 hover:bg-off-white/10 transition-colors">
+                        <div class="font-display font-extrabold text-3xl text-salvia-vibrante mb-2">100%</div>
+                        <h4 class="font-display font-bold text-base text-off-white mb-2">Taxa de Cumprimento de Rotas Programadas</h4>
+                        <p class="text-xs text-areia/80 leading-relaxed">100% de execução das viagens agendadas, com veículos reserva de prontidão para contingências.</p>
+                    </div>
+
+                    <div class="bg-off-white/5 border border-salvia/20 rounded-2xl p-6 hover:bg-off-white/10 transition-colors">
+                        <div class="font-display font-extrabold text-3xl text-salvia-vibrante mb-2">NPS / CSAT</div>
+                        <h4 class="font-display font-bold text-base text-off-white mb-2">Índice de Satisfação dos Passageiros</h4>
+                        <p class="text-xs text-areia/80 leading-relaxed">Pesquisas periódicas de avaliação sobre conforto, condução, limpeza e cordialidade.</p>
+                    </div>
+
+                    <div class="bg-off-white/5 border border-salvia/20 rounded-2xl p-6 hover:bg-off-white/10 transition-colors">
+                        <div class="font-display font-extrabold text-3xl text-salvia-vibrante mb-2">ZERO</div>
+                        <h4 class="font-display font-bold text-base text-off-white mb-2">Zero Ocorrências de Segurança</h4>
+                        <p class="text-xs text-areia/80 leading-relaxed">Monitoramento preventivo de telemetria para manter índice zero de infrações ou incidentes de trânsito.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simulador de Roteirização de Turnos (Serviço 01) -->
+    <section id="simulacao" class="py-20 lg:py-24 bg-areia/45">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-off-white rounded-3xl border border-areia shadow-xl overflow-hidden grid lg:grid-cols-12">
+                <!-- Left Info -->
+                <div class="lg:col-span-5 bg-verde-profundo text-off-white p-8 sm:p-10 flex flex-col justify-between">
+                    <div class="space-y-5">
+                        <span class="inline-block bg-salvia text-verde-escuro font-display font-bold text-xs uppercase tracking-widest px-3 py-1 rounded-md">
+                            Planejamento de Turnos • Serviço 01
+                        </span>
+                        <h2 class="font-display font-extrabold text-3xl leading-tight">
+                            Simule o transporte regular porta a porta da sua equipe.
+                        </h2>
+                        <p class="text-sm text-areia/85 leading-relaxed">
+                            Informe o perfil do turno e o volume de colaboradores em Ribas do Rio Pardo – MS para gerar um dimensionamento preliminar de frota e roteirização.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4 pt-8 border-t border-salvia/20 mt-8 text-sm">
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-salvia shrink-0"></i>
+                            <span>Origem: Bairros de Ribas do Rio Pardo – MS</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="factory" class="w-5 h-5 text-salvia shrink-0"></i>
+                            <span>Destino: Portarias do Complexo Industrial Suzano</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="shield-check" class="w-5 h-5 text-salvia shrink-0"></i>
+                            <span>Chegada programada: 15 a 20 min antes do turno</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Form -->
+                <div class="lg:col-span-7 p-8 sm:p-10">
+                    <form id="turnoForm" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-verde-profundo mb-2">Empresa / Área Contratante</label>
+                                <input type="text" id="empresa" required placeholder="Ex: Operação Industrial / Parceira" class="w-full px-4 py-3 rounded-xl bg-white border border-areia focus:border-verde-profundo focus:outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-verde-profundo mb-2">Perfil dos Colaboradores</label>
+                                <select id="perfil" class="w-full px-4 py-3 rounded-xl bg-white border border-areia focus:border-verde-profundo focus:outline-none text-sm">
+                                    <option value="Operadores de Produção e Área Industrial">Operadores de Produção e Área Industrial</option>
+                                    <option value="Equipes de Manutenção e Confiabilidade">Equipes de Manutenção e Confiabilidade</option>
+                                    <option value="Lideranças Operacionais e Supervisores">Lideranças Operacionais e Supervisores</option>
+                                    <option value="Colaboradores Administrativos (Horário Estendido)">Colaboradores Administrativos (Horário Estendido)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-verde-profundo mb-2">Quantidade Estimada de Passageiros</label>
+                                <input type="number" id="qtdPassageiros" min="1" max="500" value="15" required class="w-full px-4 py-3 rounded-xl bg-white border border-areia focus:border-verde-profundo focus:outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-verde-profundo mb-2">Região / Bairros de Embarque</label>
+                                <input type="text" id="bairros" required placeholder="Ex: Centro, São Joaquim, Estoril..." class="w-full px-4 py-3 rounded-xl bg-white border border-areia focus:border-verde-profundo focus:outline-none text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-verde-profundo mb-2">Faixa / Turno Operacional</label>
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="turno" value="Turno A (Manhã: 05h30–07h00)" checked class="peer sr-only">
+                                    <div class="text-center text-xs font-semibold py-2.5 px-3 rounded-xl border border-areia bg-white peer-checked:bg-verde-profundo peer-checked:text-off-white peer-checked:border-verde-profundo transition-all">
+                                        Turno A (Manhã)
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="turno" value="Turno B (Tarde: 14h00–16h30)" class="peer sr-only">
+                                    <div class="text-center text-xs font-semibold py-2.5 px-3 rounded-xl border border-areia bg-white peer-checked:bg-verde-profundo peer-checked:text-off-white peer-checked:border-verde-profundo transition-all">
+                                        Turno B (Tarde)
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="turno" value="Turno C (Noite/Madrugada: 22h30–00h30)" class="peer sr-only">
+                                    <div class="text-center text-xs font-semibold py-2.5 px-3 rounded-xl border border-areia bg-white peer-checked:bg-verde-profundo peer-checked:text-off-white peer-checked:border-verde-profundo transition-all">
+                                        Turno C (Noite)
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="turno" value="Escala 24/7 (Ininterrupta + Finais de Semana)" class="peer sr-only">
+                                    <div class="text-center text-xs font-semibold py-2.5 px-3 rounded-xl border border-areia bg-white peer-checked:bg-verde-profundo peer-checked:text-off-white peer-checked:border-verde-profundo transition-all">
+                                        Escala 24/7
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full bg-verde-profundo hover:bg-verde-vibrante text-off-white font-display font-bold text-sm py-4 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+                            <i data-lucide="route" class="w-4 h-4 text-salvia"></i>
+                            <span>Dimensionar Frota &amp; Roteiro Porta a Porta</span>
+                        </button>
+                    </form>
+
+                    <!-- Dynamic Output Box -->
+                    <div id="resultadoBox" class="hidden mt-6 p-5 rounded-2xl bg-areia/70 border border-verde-profundo/20 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-verde-profundo flex items-center gap-1.5">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-verde-vibrante"></i>
+                                Dimensionamento Preliminar — Serviço 01
+                            </span>
+                            <button type="button" onclick="copiarResumo()" class="text-xs font-bold text-verde-profundo underline hover:text-verde-vibrante">Copiar escopo</button>
+                        </div>
+                        <p id="resumoTexto" class="text-xs sm:text-sm text-verde-profundo leading-relaxed font-medium"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Footer -->
+    <footer class="bg-verde-escuro text-areia py-14 border-t border-salvia/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 pb-10 border-b border-salvia/20">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-verde-profundo border border-salvia/30 flex items-center justify-center">
+                            <span class="font-display font-extrabold text-salvia-vibrante text-lg">L</span>
+                        </div>
+                        <div>
+                            <div class="font-display font-bold text-off-white text-base">LEVARE MOBILIDADE</div>
+                            <div class="text-xs text-salvia">“Leveza que acompanha cada deslocamento.”</div>
+                        </div>
+                    </div>
+                    <p class="text-xs text-areia/75 leading-relaxed">
+                        Transporte Corporativo e Mobilidade Industrial de Pessoas em Ribas do Rio Pardo – MS. Atendimento dedicado ao Complexo Industrial da Suzano e parceiros.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-xs uppercase tracking-wider text-salvia mb-3">Institucional</h4>
+                    <ul class="space-y-2 text-xs text-areia/80">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Página Inicial</a></li>
+                        <li><a href="sobre-nos.html" class="hover:text-white transition-colors">História e Valores</a></li>
+                        <li><a href="cases-antes-depois.html" class="hover:text-white transition-colors">Cases: Antes e Depois</a></li>
+                        <li><a href="avaliacoes-selos.html" class="hover:text-white transition-colors">Avaliações e Selos</a></li>
+                        <li><a href="clientes-parceiros.html" class="hover:text-white transition-colors">Clientes Parceiros</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-xs uppercase tracking-wider text-salvia mb-3">Portfólio de Serviços</h4>
+                    <ul class="space-y-2 text-xs text-areia/80">
+                        <li><a href="servico-01.html" class="hover:text-white transition-colors">01. Transporte Regular de Turnos</a></li>
+                        <li><a href="servico-02.html" class="hover:text-white transition-colors">02. Atendimento Sob Demanda</a></li>
+                        <li><a href="servico-03.html" class="hover:text-white transition-colors">03. Traslado Executivo &amp; Aeroporto</a></li>
+                        <li><a href="servico-04.html" class="hover:text-white transition-colors">04. Equipes Técnicas &amp; Prestadores</a></li>
+                        <li><a href="servico-05.html" class="hover:text-white transition-colors">05. Gestão de Contratos Corporativos</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-xs uppercase tracking-wider text-salvia mb-3">Atendimento &amp; Contato</h4>
+                    <ul class="space-y-2 text-xs text-areia/80">
+                        <li><a href="orcamento.html" class="hover:text-white transition-colors">Solicitar Orçamento B2B</a></li>
+                        <li><a href="contato.html" class="hover:text-white transition-colors">Telefone, WhatsApp &amp; Endereço</a></li>
+                        <li class="text-salvia pt-1">Plantão Operacional: 24h / 7 dias</li>
+                        <li>Ribas do Rio Pardo – MS</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-areia/70">
+                <p>© 2026 Levare Mobilidade • Todos os direitos reservados (Dados ilustrativos para Projeto Integrador).</p>
+                <p>Ribas do Rio Pardo – Mato Grosso do Sul (MS)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        const mobileDrawer = document.getElementById('mobileMenuDrawer');
+        if (mobileBtn && mobileDrawer) {
+            mobileBtn.addEventListener('click', () => {
+                mobileDrawer.classList.toggle('hidden');
+            });
+        }
+    </script>
+    <script>
+        
+
+        const form = document.getElementById('turnoForm');
+        const resultadoBox = document.getElementById('resultadoBox');
+        const resumoTexto = document.getElementById('resumoTexto');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const empresa = document.getElementById('empresa').value;
+            const perfil = document.getElementById('perfil').value;
+            const qtd = parseInt(document.getElementById('qtdPassageiros').value, 10);
+            const bairros = document.getElementById('bairros').value;
+            const turno = document.querySelector('input[name="turno"]:checked').value;
+
+            let sugestaoFrota = "";
+            if (qtd <= 4) {
+                sugestaoFrota = "1 Sedan Executivo ou SUV Corporativo (rota dispersa/direta)";
+            } else if (qtd <= 15) {
+                sugestaoFrota = "1 Van Executiva Climatizada (15 lugares)";
+            } else {
+                const vans = Math.ceil(qtd / 15);
+                sugestaoFrota = `${vans} Vans Executivas Climatizadas roteirizadas por proximidade de bairro`;
+            }
+
+            resumoTexto.textContent = `Serviço 01 (Porta a Porta) — Solicitante: ${empresa} | Público: ${perfil} (${qtd} colaboradores) | Bairros: ${bairros} | Janela: ${turno} | Frota sugerida: ${sugestaoFrota} com chegada à portaria Suzano 15–20 min antes do turno e SLA > 99%.`;
+            resultadoBox.classList.remove('hidden');
+        });
+
+        function copiarResumo() {
+            navigator.clipboard.writeText(resumoTexto.textContent);
+            alert('Dimensionamento copiado para a área de transferência!');
+        }
+    </script>
+</body>
+</html>

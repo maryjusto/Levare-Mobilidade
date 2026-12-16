@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato e Localização | Levare Mobilidade</title>
+    <meta name="description" content="Canais de atendimento, telefone, e-mail, WhatsApp 24h e mapa de localização da Levare Mobilidade em Ribas do Rio Pardo - MS.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'verde-profundo': '#35483F',
+                        'verde-escuro': '#24332C',
+                        'verde-vibrante': '#466154',
+                        'salvia': '#A8B5A0',
+                        'salvia-vibrante': '#B8C7AF',
+                        'areia': '#E9E4D9',
+                        'off-white': '#FAF9F5',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF9F5;
+            color: #35483F;
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 85% 20%, rgba(168, 181, 160, 0.25) 0%, rgba(53, 72, 63, 0) 55%),
+                        linear-gradient(135deg, #24332C 0%, #35483F 60%, #3F574C 100%);
+        }
+        .glass-card {
+            background: rgba(250, 249, 245, 0.08);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(168, 181, 160, 0.25);
+        }
+        .pattern-grid {
+            background-image: radial-gradient(#A8B5A0 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        .dropdown:hover .dropdown-menu,
+        .dropdown:focus-within .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+    </style>
+</head><body class="antialiased selection:bg-salvia selection:text-verde-profundo">
+
+    <!-- Top Institutional Bar -->
+    <div class="bg-verde-escuro text-areia text-xs py-2.5 px-4 border-b border-salvia/20">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2 font-medium">
+                <span class="inline-block w-2 h-2 rounded-full bg-salvia animate-pulse"></span>
+                <span>Operação Contínua 24/7 • Ribas do Rio Pardo – Mato Grosso do Sul (MS)</span>
+            </div>
+            <div class="flex items-center gap-4 text-salvia">
+                <span>Transporte Corporativo e Mobilidade Industrial • Complexo Suzano &amp; Parceiros</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation (Verde Profundo - 5 Botões Principais com Dropdown) -->
+    <header class="sticky top-0 z-50 bg-verde-profundo border-b border-salvia/20 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Institutional Logo SVG -->
+            <a href="index.html" class="flex items-center gap-3 group shrink-0">
+                <div class="w-11 h-11 rounded-xl bg-verde-escuro border border-salvia/30 flex items-center justify-center shadow-md group-hover:bg-verde-vibrante transition-colors">
+                    <svg class="w-7 h-7 text-off-white" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 27H14M4 32H11" stroke="#A8B5A0" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M14 25C14 20.5817 17.5817 17 22 17H32.5C35.2 17 37.6 18.4 39 20.7L41.8 25.3C42.6 26.5 43 27.9 43 29.3V31C43 32.1046 42.1046 33 41 33H38.5" stroke="#FAF9F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M14 25V31C14 32.1046 14.8954 33 16 33H18.5" stroke="#FAF9F5" stroke-width="2.8" stroke-linecap="round"/>
+                        <path d="M23.5 33H33.5" stroke="#FAF9F5" stroke-width="2.8" stroke-linecap="round"/>
+                        <circle cx="21" cy="33" r="3" fill="#A8B5A0" stroke="#FAF9F5" stroke-width="2"/>
+                        <circle cx="36" cy="33" r="3" fill="#A8B5A0" stroke="#FAF9F5" stroke-width="2"/>
+                        <path d="M21 23H35.5" stroke="#A8B5A0" stroke-width="2.2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-baseline gap-1.5">
+                        <span class="font-display font-extrabold text-xl tracking-tight text-off-white">LEVARE</span>
+                        <span class="font-display font-semibold text-[11px] tracking-widest uppercase text-verde-escuro bg-salvia px-2 py-0.5 rounded">Mobilidade</span>
+                    </div>
+                    <p class="text-[10px] text-areia/85 font-medium leading-tight mt-0.5">Leveza que acompanha cada deslocamento.</p>
+                </div>
+            </a>
+
+            <!-- Desktop 5 Main Dropdown Buttons -->
+            <nav class="hidden lg:flex items-center gap-2 text-sm font-semibold text-off-white">
+                
+                <!-- 1. Menu -->
+                <div class="relative dropdown">
+                    <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl hover:bg-verde-escuro/70 hover:text-salvia-vibrante transition-colors">
+                        <span>Menu</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-salvia"></i>
+                    </button>
+                    <div class="dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute left-0 mt-1.5 w-64 rounded-2xl bg-off-white text-verde-profundo shadow-xl border border-areia py-2 z-50">
+                        <a href="index.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="home" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Página Inicial (Visão Geral)</span>
+                        </a>
+                        <a href="index.html#empresa" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="building-2" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Apresentação da Empresa</span>
+                        </a>
+                        <a href="index.html#operacao" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="shield-check" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Operação 24/7 &amp; Frota</span>
+                        </a>
+                        <a href="index.html#servicos" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="layers" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Portfólio de Serviços</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2. Sobre nós -->
+                <div class="relative dropdown">
+                    <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl hover:bg-verde-escuro/70 hover:text-salvia-vibrante transition-colors">
+                        <span>Sobre nós</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-salvia"></i>
+                    </button>
+                    <div class="dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute left-0 mt-1.5 w-64 rounded-2xl bg-off-white text-verde-profundo shadow-xl border border-areia py-2 z-50">
+                        <a href="sobre-nos.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="book-open" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>História e Valores da Empresa</span>
+                        </a>
+                        <a href="sobre-nos.html#missao-visao" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="compass" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Missão, Visão e Pilares</span>
+                        </a>
+                        <a href="sobre-nos.html#governanca-ssma" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="award" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Cultura de Segurança SSMA</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. Serviços -->
+                <div class="relative dropdown">
+                    <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl hover:bg-verde-escuro/70 hover:text-salvia-vibrante transition-colors">
+                        <span>Serviços</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-salvia"></i>
+                    </button>
+                    <div class="dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute left-0 mt-1.5 w-80 rounded-2xl bg-off-white text-verde-profundo shadow-xl border border-areia py-2 z-50">
+                        <a href="servico-01.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <span class="bg-salvia text-verde-escuro font-bold px-1.5 py-0.5 rounded text-[10px]">01</span>
+                            <span>Transporte Regular de Turnos</span>
+                        </a>
+                        <a href="servico-02.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <span class="bg-salvia text-verde-escuro font-bold px-1.5 py-0.5 rounded text-[10px]">02</span>
+                            <span>Atendimento Sob Demanda</span>
+                        </a>
+                        <a href="servico-03.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <span class="bg-salvia text-verde-escuro font-bold px-1.5 py-0.5 rounded text-[10px]">03</span>
+                            <span>Traslado Executivo &amp; Aeroporto</span>
+                        </a>
+                        <a href="servico-04.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <span class="bg-salvia text-verde-escuro font-bold px-1.5 py-0.5 rounded text-[10px]">04</span>
+                            <span>Equipes Técnicas &amp; Prestadores</span>
+                        </a>
+                        <a href="servico-05.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <span class="bg-salvia text-verde-escuro font-bold px-1.5 py-0.5 rounded text-[10px]">05</span>
+                            <span>Gestão de Contratos Corporativos</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4. Provas | Cases -->
+                <div class="relative dropdown">
+                    <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl hover:bg-verde-escuro/70 hover:text-salvia-vibrante transition-colors">
+                        <span>Provas | Cases</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-salvia"></i>
+                    </button>
+                    <div class="dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute left-0 mt-1.5 w-72 rounded-2xl bg-off-white text-verde-profundo shadow-xl border border-areia py-2 z-50">
+                        <a href="cases-antes-depois.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="arrow-left-right" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Portfólio e Casos (Antes e Depois)</span>
+                        </a>
+                        <a href="avaliacoes-selos.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="badge-check" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Avaliações e Selos de Qualidade</span>
+                        </a>
+                        <a href="clientes-parceiros.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="handshake" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Clientes Parceiros (+10 Empresas)</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5. Contato -->
+                <div class="relative dropdown">
+                    <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-salvia text-verde-escuro font-bold hover:bg-salvia-vibrante transition-colors shadow-sm">
+                        <span>Contato</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-verde-escuro"></i>
+                    </button>
+                    <div class="dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute right-0 mt-1.5 w-72 rounded-2xl bg-off-white text-verde-profundo shadow-xl border border-areia py-2 z-50">
+                        <a href="orcamento.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="file-spreadsheet" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Formulário de Orçamento B2B</span>
+                        </a>
+                        <a href="contato.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs font-semibold hover:bg-areia/70 transition-colors">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-verde-profundo"></i>
+                            <span>Canais de Atendimento &amp; Mapa</span>
+                        </a>
+                    </div>
+                </div>
+
+            </nav>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobileMenuBtn" type="button" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl bg-verde-escuro text-off-white border border-salvia/30 hover:bg-verde-vibrante">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobileMenuDrawer" class="hidden lg:hidden bg-verde-escuro border-t border-salvia/20 px-4 pt-3 pb-6 space-y-4 text-sm text-off-white max-h-[82vh] overflow-y-auto">
+            <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-salvia mb-1.5">1. Menu</div>
+                <div class="grid grid-cols-1 gap-1 pl-2 border-l border-salvia/30">
+                    <a href="index.html" class="py-1.5 text-areia hover:text-white">Página Inicial</a>
+                    <a href="index.html#empresa" class="py-1.5 text-areia hover:text-white">Apresentação da Empresa</a>
+                    <a href="index.html#operacao" class="py-1.5 text-areia hover:text-white">Operação 24/7 &amp; Frota</a>
+                </div>
+            </div>
+            <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-salvia mb-1.5">2. Sobre nós</div>
+                <div class="grid grid-cols-1 gap-1 pl-2 border-l border-salvia/30">
+                    <a href="sobre-nos.html" class="py-1.5 text-areia hover:text-white">História e Valores da Empresa</a>
+                </div>
+            </div>
+            <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-salvia mb-1.5">3. Serviços</div>
+                <div class="grid grid-cols-1 gap-1 pl-2 border-l border-salvia/30">
+                    <a href="servico-01.html" class="py-1.5 text-areia hover:text-white">01. Transporte Regular de Turnos</a>
+                    <a href="servico-02.html" class="py-1.5 text-areia hover:text-white">02. Atendimento Sob Demanda</a>
+                    <a href="servico-03.html" class="py-1.5 text-areia hover:text-white">03. Traslado Executivo &amp; Aeroporto</a>
+                    <a href="servico-04.html" class="py-1.5 text-areia hover:text-white">04. Equipes Técnicas &amp; Prestadores</a>
+                    <a href="servico-05.html" class="py-1.5 text-areia hover:text-white">05. Gestão de Contratos Corporativos</a>
+                </div>
+            </div>
+            <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-salvia mb-1.5">4. Provas | Cases</div>
+                <div class="grid grid-cols-1 gap-1 pl-2 border-l border-salvia/30">
+                    <a href="cases-antes-depois.html" class="py-1.5 text-areia hover:text-white">Portfólio e Casos (Antes e Depois)</a>
+                    <a href="avaliacoes-selos.html" class="py-1.5 text-areia hover:text-white">Avaliações e Selos de Qualidade</a>
+                    <a href="clientes-parceiros.html" class="py-1.5 text-areia hover:text-white">Clientes Parceiros (+10 Clientes)</a>
+                </div>
+            </div>
+            <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-salvia mb-1.5">5. Contato</div>
+                <div class="grid grid-cols-1 gap-1 pl-2 border-l border-salvia/30">
+                    <a href="orcamento.html" class="py-1.5 text-areia hover:text-white">Formulário de Orçamento</a>
+                    <a href="contato.html" class="py-1.5 text-areia hover:text-white">Dados de Contato &amp; Mapa</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-off-white relative overflow-hidden">
+        <div class="absolute inset-0 pattern-grid opacity-10 pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 relative z-10">
+            <div class="max-w-3xl space-y-5">
+                <div class="inline-flex items-center gap-2.5 bg-salvia/20 border border-salvia/40 text-salvia-vibrante px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                    <span>Contato • Canais &amp; Localização</span>
+                </div>
+                <h1 class="font-display font-extrabold text-4xl sm:text-5xl leading-[1.1] tracking-tight text-off-white">
+                    Fale com a <span class="text-salvia-vibrante">Levare Mobilidade</span>
+                </h1>
+                <p class="text-lg text-areia/90 leading-relaxed">
+                    Nossa central de atendimento e torre de controle operam 24 horas por dia em Ribas do Rio Pardo – MS para atender gestores, equipes técnicas e passageiros (dados ilustrativos).
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Canais de Contato + Mapa Google Maps -->
+    <section class="py-20 lg:py-24 bg-off-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            
+            <!-- 4 Cards de Contato (Todos com a mesma cor branca) -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white border border-areia p-6 rounded-3xl shadow-sm space-y-3">
+                    <div class="w-11 h-11 rounded-xl bg-verde-profundo text-salvia-vibrante flex items-center justify-center">
+                        <i data-lucide="phone" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-verde-profundo">Telefone Central</h3>
+                    <p class="text-sm font-bold text-verde-profundo">(67) 3238-4900</p>
+                    <p class="text-xs text-verde-profundo/75 leading-relaxed">
+                        Atendimento administrativo, comercial e agendamento de contratos corporativos (Seg a Sex, 07h às 18h).
+                    </p>
+                </div>
+
+                <div class="bg-white border border-areia p-6 rounded-3xl shadow-sm space-y-3">
+                    <div class="w-11 h-11 rounded-xl bg-verde-profundo text-salvia-vibrante flex items-center justify-center">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-verde-profundo">WhatsApp Plantão 24h</h3>
+                    <p class="text-sm font-bold text-verde-profundo">(67) 99842-7100</p>
+                    <p class="text-xs text-verde-profundo/75 leading-relaxed">
+                        Canal rápido para acionamentos sob demanda, horas extras, receptivos CGR e suporte imediato de turno.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-areia p-6 rounded-3xl shadow-sm space-y-3">
+                    <div class="w-11 h-11 rounded-xl bg-verde-profundo text-salvia-vibrante flex items-center justify-center">
+                        <i data-lucide="mail" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-verde-profundo">E-mail Corporativo</h3>
+                    <p class="text-sm font-bold text-verde-profundo break-all">contato@levaremobilidade.com.br</p>
+                    <p class="text-xs text-verde-profundo/75 leading-relaxed">
+                        Envio de escalas de turnos, cotações B2B, documentação SSMA e relatórios de faturamento.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-areia p-6 rounded-3xl shadow-sm space-y-3">
+                    <div class="w-11 h-11 rounded-xl bg-verde-profundo text-salvia-vibrante flex items-center justify-center">
+                        <i data-lucide="map-pin" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-verde-profundo">Base Operacional</h3>
+                    <p class="text-sm font-bold text-verde-profundo">Av. Aureliano Moura Brandão, 1450</p>
+                    <p class="text-xs text-verde-profundo/75 leading-relaxed">
+                        Centro • Ribas do Rio Pardo – MS • CEP 79180-000 (Acesso rápido à Rodovia BR-262).
+                    </p>
+                </div>
+            </div>
+
+            <!-- Mapa Google Maps + Informações de Acesso -->
+            <div class="bg-white border border-areia rounded-3xl overflow-hidden shadow-lg grid lg:grid-cols-12">
+                <div class="lg:col-span-5 bg-verde-profundo text-off-white p-8 sm:p-10 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <span class="inline-block bg-salvia text-verde-escuro font-display font-bold text-xs uppercase tracking-widest px-3 py-1 rounded-md">
+                            Localização Estratégica
+                        </span>
+                        <h2 class="font-display font-extrabold text-2xl sm:text-3xl leading-tight">
+                            Sede em Ribas do Rio Pardo – Mato Grosso do Sul
+                        </h2>
+                        <p class="text-sm text-areia/85 leading-relaxed">
+                            Nossa base operacional está posicionada estrategicamente para atendimento imediato aos bairros residenciais da cidade, hotéis corporativos e ao corredor logístico da BR-262 rumo ao Complexo Industrial da Suzano.
+                        </p>
+                    </div>
+
+                    <div class="space-y-3 pt-4 border-t border-salvia/20 text-xs text-areia/90">
+                        <p><strong>Endereço Fictício:</strong> Av. Aureliano Moura Brandão, 1450 – Centro, Ribas do Rio Pardo – MS</p>
+                        <p><strong>Distância até a Planta Suzano:</strong> ~22 km (aprox. 25 minutos)</p>
+                        <p><strong>Distância até Aeroporto CGR:</strong> ~102 km pela BR-262 (aprox. 1h25)</p>
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="orcamento.html" class="inline-flex items-center gap-2 bg-salvia hover:bg-salvia-vibrante text-verde-escuro font-display font-bold text-xs px-5 py-3 rounded-xl transition-colors">
+                            <span>Solicitar Orçamento Online</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Google Maps Embed -->
+                <div class="lg:col-span-7 min-h-[380px] bg-areia">
+                    <iframe
+                        title="Mapa de Localização Levare Mobilidade - Ribas do Rio Pardo MS"
+                        src="https://www.google.com/maps?q=Ribas+do+Rio+Pardo,+MS,+Brasil&output=embed"
+                        width="100%"
+                        height="100%"
+                        style="border:0; min-height: 400px;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-verde-escuro text-areia py-14 border-t border-salvia/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 pb-10 border-b border-salvia/20">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-verde-profundo border border-salvia/30 flex items-center justify-center">
+                            <span class="font-display font-extrabold text-salvia-vibrante text-lg">L</span>
+                        </div>
+                        <div>
+                            <div class="font-display font-bold text-off-white text-base">LEVARE MOBILIDADE</div>
+                            <div class="text-xs text-salvia">“Leveza que acompanha cada deslocamento.”</div>
+                        </div>
+                    </div>
+                    <p class="text-xs text-areia/75 leading-relaxed">
+                        Transporte Corporativo e Mobilidade Industrial de Pessoas em Ribas do Rio Pardo – MS. Atendimento dedicado ao Complexo Industrial da Suzano e parceiros.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-xs uppercase tracking-wider text-salvia mb-3">Institucional</h4>
+                    <ul class="space-y-2 text-xs text-areia/80">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Página Inicial</a></li>
+                        <li><a href="sobre-nos.html" class="hover:text-white transition-colors">História e Valores</a></li>
+                        <li><a href="cases-antes-depois.html" class="hover:text-white transition-colors">Cases: Antes e Depois</a></li>
+                        <li><a href="avaliacoes-selos.html" class="hover:text-white transition-colors">Avaliações e Selos</a></li>
+                        <li><a href="clientes-parceiros.html" class="hover:text-white transition-colors">Clientes Parceiros</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-xs uppercase tracking-wider text-salvia mb-3">Portfólio de Serviços</h4>
+                    <ul class="space-y-2 text-xs text-areia/80">
+                        <li><a href="servico-01.html" class="hover:text-white transition-colors">01. Transporte Regular de Turnos</a></li>
+                        <li><a href="servico-02.html" class="hover:text-white transition-colors">02. Atendimento Sob Demanda</a></li>
+                        <li><a href="servico-03.html" class="hover:text-white transition-colors">03. Traslado Executivo &amp; Aeroporto</a></li>
+                        <li><a href="servico-04.html" class="hover:text-white transition-colors">04. Equipes Técnicas &amp; Prestadores</a></li>
+                        <li><a href="servico-05.html" class="hover:text-white transition-colors">05. Gestão de Contratos Corporativos</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-xs uppercase tracking-wider text-salvia mb-3">Atendimento &amp; Contato</h4>
+                    <ul class="space-y-2 text-xs text-areia/80">
+                        <li><a href="orcamento.html" class="hover:text-white transition-colors">Solicitar Orçamento B2B</a></li>
+                        <li><a href="contato.html" class="hover:text-white transition-colors">Telefone, WhatsApp &amp; Endereço</a></li>
+                        <li class="text-salvia pt-1">Plantão Operacional: 24h / 7 dias</li>
+                        <li>Ribas do Rio Pardo – MS</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-areia/70">
+                <p>© 2026 Levare Mobilidade • Todos os direitos reservados (Dados ilustrativos para Projeto Integrador).</p>
+                <p>Ribas do Rio Pardo – Mato Grosso do Sul (MS)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        const mobileDrawer = document.getElementById('mobileMenuDrawer');
+        if (mobileBtn && mobileDrawer) {
+            mobileBtn.addEventListener('click', () => {
+                mobileDrawer.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>
